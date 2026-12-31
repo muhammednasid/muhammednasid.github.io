@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muhammed Nasid | Applied Mathematics</title>
     <meta name="description" content="Academic and research portfolio of Muhammed Nasid K T, Applied Mathematics graduate.">
-
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
         * {
             margin: 0;
@@ -159,12 +160,24 @@
             color: #176c9b;
         }
 
-        footer {
-            background: #101b2d;
-            color: #dce5f0;
-            text-align: center;
-            padding: 30px;
-        }
+        .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 18px;
+}
+
+.social-links a {
+    color: #65d6ad;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: white;
+    transform: translateY(-4px);
+}
 
         footer a {
             color: #65d6ad;
@@ -269,7 +282,6 @@
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
     </nav>
 </header>
 
@@ -447,34 +459,50 @@
     </div>
 </section>
 
-<section id="contact">
-    <div class="content">
-        <h2 class="section-title">Contact</h2>
 
-        <p>
-            Interested in research collaborations,
-            PhD opportunities and scientific computing projects.
-        </p>
 
-        <p style="margin-top:15px;">
-            GitHub:
-            <a href="https://github.com/muhammednasid">
-                github.com/muhammednasid
-            </a>
-        </p>
-
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/muhammed-nasid-k-t-97a0b341a/">
-                LinkedIn Profile
-            </a>
-        </p>
-    </div>
-</section>
 
 <footer>
+    
+
+    <div class="social-links">
+
+        <!-- GitHub -->
+        <a href="https://github.com/muhammednasid"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="www.linkedin.com/in/muhammed-nasid-k-t"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a href="YOUR_INSTAGRAM_URL"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <!-- X -->
+        <a href="https://x.com/muha_nas__"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+        </a>
+
+    </div>
     <p>© 2026 Muhammed Nasid K T | Academic Portfolio</p>
 </footer>
+
 
 </body>
 </html>
