@@ -182,14 +182,56 @@
                 padding: 75px 8%;
             }
         }
-        .profile-photo {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid #65d6ad;
-    margin-bottom: 25px;
+       
+.hero-layout {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 65px;
 }
+
+.hero-image {
+    flex: 0 0 280px;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+    border: 3px solid #65d6ad;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 18px 0;
+}
+
+.hero-content h2 {
+    color: #65d6ad;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 750px) {
+    .hero-layout {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 270px;
+    }
+}
+
     </style>
 </head>
 
