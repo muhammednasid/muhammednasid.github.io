@@ -95,15 +95,22 @@
             font-weight: bold;
         }
 
-        .primary {
-            background: #65d6ad;
-            color: #101b2d;
-        }
+       .primary,
+.secondary,
+.btn-cv {
+    background: #65d6ad;
+    color: #101b2d;
+    border: 1px solid #65d6ad;
+    transition: 0.3s ease;
+}
 
-        .secondary {
-            border: 1px solid #8293a9;
-            color: white;
-        }
+.primary:hover,
+.secondary:hover,
+.btn-cv:hover {
+    background: #45bd96;
+    border-color: #45bd96;
+    color: #101b2d;
+}
 
         section {
             padding: 75px 8%;
@@ -231,14 +238,7 @@
         height: 270px;
     }
 }
-.btn-cv {
-    background-color: #65d6ad;
-    color: white;
-}
 
-.btn-cv:hover {
-    background-color: #1d4ed8;
-}
     </style>
 </head>
 
