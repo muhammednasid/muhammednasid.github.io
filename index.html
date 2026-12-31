@@ -238,7 +238,23 @@
         height: 270px;
     }
 }
+.email-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #c4d0df;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
 
+.email-link:hover {
+    color: #65d6ad;
+}
+
+.email-link span {
+    font-size: 19px;
+}
     </style>
 </head>
 
@@ -272,14 +288,11 @@
             <h1>MUHAMMED NASID K T</h1>
 
             <h2>M.Sc. Applied Mathematics</h2>
-
-            <p>
-                Exploring Mathematics through Computation.
-                Interested in Partial Differential Equations,
-                Numerical Analysis, Mathematical Modelling
-                and Scientific Computing.
-            </p>
-
+            <a href="mailto:nasidnasikt@gmail.com" class="email-link">
+    <span>✉</span>
+    nasidnasikt@gmail.com
+</a>
+        
             <div class="buttons">
                 <a href="#research" class="btn primary">
                     Explore Research
