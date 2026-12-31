@@ -257,22 +257,33 @@ footer {
         height: 270px;
     }
 }
-.email-link {
+.contact-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.email-link,
+.orcid-link {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
+    gap: 8px;
     color: #c4d0df;
     text-decoration: none;
     font-size: 15px;
-    margin-bottom: 18px;
+    transition: 0.3s ease;
 }
 
-.email-link:hover {
+.email-link:hover,
+.orcid-link:hover {
     color: #65d6ad;
 }
 
-.email-link span {
-    font-size: 19px;
+.orcid-link i {
+    color: #A6CE39;
+    font-size: 20px;
 }
     </style>
 </head>
@@ -304,10 +315,22 @@ footer {
             <h1>MUHAMMED NASID K T</h1>
 
             <h2>M.Sc. Applied Mathematics</h2>
-            <a href="mailto:nasidnasikt@gmail.com" class="email-link">
-    <span>✉</span>
-    nasidnasikt@gmail.com
-</a>
+            <div class="contact-links">
+
+    <a href="mailto:nasidnasikt@gmail.com" class="email-link">
+        <i class="fas fa-envelope"></i>
+        nasidnasikt@gmail.com
+    </a>
+
+    <a href="https://orcid.org/0009-0009-2028-0373"
+       class="orcid-link"
+       target="_blank"
+       rel="noopener noreferrer">
+        <i class="fab fa-orcid"></i>
+        0009-0009-2028-0373
+    </a>
+
+</div>
         
             <div class="buttons">
                 
