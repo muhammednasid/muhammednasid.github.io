@@ -1,6 +1,11 @@
 
 const newsItems = [
     {
+    date: "January 2027",
+    title: "New Research Achievement",
+    text: "Write your news update here."
+    },
+    {
         date: "December 2026",
         title: "Completed M.Sc. Applied Mathematics",
         text: "Successfully completed my M.Sc. in Applied Mathematics at the Central University of Tamil Nadu."
