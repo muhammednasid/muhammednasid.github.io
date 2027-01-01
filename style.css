@@ -131,3 +131,19 @@ body.dark-theme .hero,
 body.dark-theme footer {
     background: #0b1422;
 }
+/* THEME SWITCH BUTTON */
+.theme-toggle {
+    background: transparent;
+    border: 1px solid #65d6ad;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 12px;
+}
+
+.theme-toggle:hover {
+    background: #65d6ad;
+    transform: scale(1.08);
+}
