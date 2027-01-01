@@ -1,0 +1,36 @@
+
+name: Update Website Last Updated Date
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - last-updated.txt
+
+permissions:
+  contents: write
+
+jobs:
+  update-date:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate update date
+        run: |
+          TZ=Asia/Kolkata date '+%B %-d, %Y' > last-updated.txt
+
+      - name: Save update date
+        run: |
+          if git diff --quiet last-updated.txt && git ls-files --error-unmatch last-updated.txt >/dev/null 2>&1; then
+            echo "Date is already current."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add last-updated.txt
+            git commit -m "Update website last-updated date"
+            git push
+          fi
