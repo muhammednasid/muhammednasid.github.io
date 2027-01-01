@@ -1,582 +1,84 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammed Nasid | Applied Mathematics</title>
-    <meta name="description" content="Academic and research portfolio of Muhammed Nasid K T, Applied Mathematics graduate.">
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f7fb;
-            color: #17263a;
-            line-height: 1.7;
-        }
-
-        header {
-            background: #101b2d;
-            color: white;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        .logo {
-            font-size: 23px;
-            font-weight: bold;
-        }
-
-        nav a {
-            color: #dce5f0;
-            text-decoration: none;
-            margin-left: 22px;
-            font-size: 14px;
-        }
-
-        nav a:hover {
-            color: #65d6ad;
-        }
-
-        .hero {
-            background: #101b2d;
-            color: white;
-            padding: 110px 8%;
-        }
-
-        .hero-content {
-            max-width: 850px;
-        }
-
-        .tag {
-            color: #65d6ad;
-            letter-spacing: 3px;
-            font-size: 13px;
-            font-weight: bold;
-        }
-
-        h1 {
-            font-size: clamp(38px, 6vw, 65px);
-            line-height: 1.2;
-            margin: 20px 0;
-        }
-
-        .hero p {
-            color: #c4d0df;
-            max-width: 650px;
-            font-size: 17px;
-        }
-
-        .buttons {
-            margin-top: 30px;
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 23px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-       .primary,
-.secondary,
-.btn-cv {
-    background: #65d6ad;
-    color: #101b2d;
-    border: 1px solid #65d6ad;
-    transition: 0.3s ease;
-}
-
-.primary:hover,
-.secondary:hover,
-.btn-cv:hover {
-    background: #45bd96;
-    border-color: #45bd96;
-    color: #101b2d;
-}
-
-        section {
-            padding: 75px 8%;
-            scroll-margin-top: 20px;
-        }
-
-        .section-title {
-            font-size: 30px;
-            margin-bottom: 25px;
-        }
-
-        .content {
-            max-width: 900px;
-        }
-
-        .card {
-            background: white;
-            padding: 25px;
-            border-radius: 10px;
-            margin: 18px 0;
-            box-shadow: 0 3px 15px rgba(0,0,0,0.04);
-        }
-
-        .card h3 {
-            margin-bottom: 8px;
-        }
-
-        .muted {
-            color: #65748a;
-        }
-
-        .skills {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .skill {
-            background: #e5edf5;
-            color: #243c5a;
-            padding: 9px 17px;
-            border-radius: 5px;
-        }
-
-        a {
-            color: #176c9b;
-        }
-
-footer {
-    background: #101b2d;
-    color: #dce5f0;
-    text-align: center;
-    padding: 30px;
-}
-
-        footer a {
-            color: #65d6ad;
-        }
-        .social-links {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 18px;
-}
-
-.social-links a {
-    color: #65d6ad;
-    font-size: 25px;
-    text-decoration: none;
-    transition: 0.3s ease;
-}
-
-.social-links a:hover {
-    color: white;
-    transform: translateY(-4px);
-}
-
-        @media (max-width: 650px) {
-            header {
-                gap: 15px;
-            }
-
-            nav {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 12px;
-            }
-
-            nav a {
-                margin-left: 0;
-            }
-
-            .hero {
-                padding: 75px 8%;
-            }
-        }
-       
-.hero-layout {
-    max-width: 1150px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    gap: 65px;
-}
-
-.hero-image {
-    flex: 0 0 280px;
-}
-
-.hero-image img {
-    width: 280px;
-    height: 350px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 16px;
-    border: 3px solid #65d6ad;
-}
-
-.hero-content {
-    flex: 1;
-}
-
-.hero-content h1 {
-    font-size: clamp(38px, 5vw, 58px);
-    margin: 18px 0;
-}
-
-.hero-content h2 {
-    color: #65d6ad;
-    font-size: 21px;
-    margin-bottom: 15px;
-}
-
-@media (max-width: 750px) {
-    .hero-layout {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 30px;
-    }
-
-    .hero-image img {
-        width: 220px;
-        height: 270px;
-    }
-}
-.contact-links {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    margin-bottom: 20px;
-}
-
-.email-link,
-.orcid-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: #c4d0df;
-    text-decoration: none;
-    font-size: 15px;
-    transition: 0.3s ease;
-}
-
-.email-link:hover,
-.orcid-link:hover {
-    color: #65d6ad;
-}
-
-.orcid-link i {
-    color: #A6CE39;
-    font-size: 20px;
-}
-        .news-item {
-    border-left: 3px solid #65d6ad;
-    padding: 5px 0 5px 20px;
-    margin: 25px 0;
-}
-
-.news-date {
-    color: #35ad88;
-    font-weight: bold;
-    font-size: 14px;
-}
-
-.news-item p {
-    color: #334155;
-    margin-top: 8px;
-    line-height: 1.7;
-    font-size: 16px;
-}
-    </style>
+    <title>Home | Muhammed Nasid</title>
+    <meta name="description" content="Academic portfolio of Muhammed Nasid K T, M.Sc. Applied Mathematics.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header>
-    <div class="logo"></div>
-
-    <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#research">Research</a>
-        <a href="#news">News</a>
-        <a href="#skills">Skills</a>
+    <a href="index.html" class="logo">MUHAMMED NASID</a>
+    <nav aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+<a href="education.html">Education</a>
+<a href="research.html">Research</a>
+<a href="projects.html">Projects</a>
+<a href="skills.html">Skills</a>
+<a href="Muhammed_Nasid_CV.pdf" target="_blank">CV</a>
     </nav>
 </header>
 
-
+<main>
 <section class="hero">
     <div class="hero-layout">
-
         <div class="hero-image">
-            <img src="profile.jpg"
-                 alt="Muhammed Nasid K T">
+            <img src="profile.jpg" alt="Muhammed Nasid K T">
         </div>
-
         <div class="hero-content">
-           
             <h1>MUHAMMED NASID K T</h1>
-
             <h2>M.Sc. Applied Mathematics</h2>
             <div class="contact-links">
-
-    <a href="mailto:nasidnasikt@gmail.com" class="email-link">
-        <i class="fas fa-envelope"></i>
-        nasidnasikt@gmail.com
-    </a>
-
-    <a href="https://orcid.org/0009-0009-2028-0373"
-       class="orcid-link"
-       target="_blank"
-       rel="noopener noreferrer">
-        <i class="fab fa-orcid"></i>
-        0009-0009-2028-0373
-    </a>
-
-</div>
-        
+                <a href="mailto:nasidnasikt@gmail.com" class="email-link"><i class="fas fa-envelope"></i> nasidnasikt@gmail.com</a>
+                <a href="https://orcid.org/0009-0009-2028-0373" class="orcid-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid"></i> 0009-0009-2028-0373</a>
+            </div>
+            <p>Research interests in numerical analysis, partial differential equations, mathematical modelling and scientific computing.</p>
             <div class="buttons">
-                
-                <a href="Muhammed_Nasid_CV.pdf"
-                   target="_blank"
-                   class="btn btn-cv">
-                   CV
-                </a>
+                <a href="Muhammed_Nasid_CV.pdf" class="btn" download><i class="fas fa-download"></i> Download CV</a>
             </div>
         </div>
-
     </div>
 </section>
-
 
 <section id="about">
     <div class="content">
         <h2 class="section-title">About Me</h2>
-
-        <p>
-            I am an M.Sc. Applied Mathematics graduate from the
-            Central University of Tamil Nadu, with a strong interest
-            in numerical analysis, partial differential equations,
-            mathematical modelling and scientific computing.
-        </p>
-
-        <p style="margin-top:15px;">
-            My master's dissertation focused on the numerical
-            approximation of tempered fractional partial differential
-            equations using finite difference methods. Through this
-            work, I developed an interest in computational techniques
-            for solving differential equations, numerical accuracy
-            and stability analysis.
-        </p>
-
-        <p style="margin-top:15px;">
-            I have experience in MATLAB and Python for numerical
-            implementation and scientific computation. My broader
-            research interests include fractional differential
-            equations, computational modelling, finite element method, fluid dynamics, 
-            mathematical modelling of biological systems, machine learning, 
-            deep learning and artificial intelligence.
-        </p>
-
-        <p style="margin-top:15px;">
-            I am enthusiastic about pursuing research opportunities
-            where I can strengthen my mathematical foundation,
-            develop computational methods and contribute to
-            interdisciplinary scientific research.
-        </p>
+        <p>I am an M.Sc. Applied Mathematics graduate from the Central University of Tamil Nadu, with a strong interest in numerical analysis, partial differential equations, mathematical modelling and scientific computing.</p>
+        <p>My master's dissertation focused on the numerical approximation of tempered fractional partial differential equations using finite difference methods. Through this work, I developed an interest in computational techniques for solving differential equations, numerical accuracy and stability analysis.</p>
+        <p>I have experience in MATLAB and Python for numerical implementation and scientific computation. My broader research interests include fractional differential equations, computational modelling, finite element method, fluid dynamics, mathematical modelling of biological systems, machine learning, deep learning and artificial intelligence.</p>
+        <p>I am enthusiastic about pursuing research opportunities where I can strengthen my mathematical foundation, develop computational methods and contribute to interdisciplinary scientific research.</p>
     </div>
 </section>
 
-    <section id="education" style="background:#edf1f6;">
+<section id="news" class="alt">
     <div class="content">
-        <h2 class="section-title">Education</h2>
-
-        <p>
-            MSc Applied Mathematics :- Central University of Tamil Nadu (2024 - 2026), India
-        </p>
-
-        <p style="margin-top:15px;">
-            BSc Mathematics :- University of Calicut (2020 - 2023), India
-        </p>
-    </div>
-</section>
-
-<section id="research">
-    <div class="content">
-        <h2 class="section-title">Research</h2>
-
-        
-<div class="card">
-    <h3>Master's Dissertation</h3>
-
-    <h4>
-        Finite Difference Method Approach on Tempered
-        Fractional Partial Differential Equations
-    </h4>
-
-    <p class="muted" style="margin-top:10px;">
-        Central University of Tamil Nadu | 2025 – 2026
-    </p>
-
-
-    <ul style="padding-left:22px; margin-top:18px;">
-        <li>
-            Derived and implemented the L1 approximation
-            of the tempered Caputo derivative with an
-            exponential tempering parameter λ, combined
-            with central and upwind spatial differences
-            in explicit schemes.
-        </li>
-
-        <li>
-            Solved tempered fractional heat, transport
-            and Burgers equations for fractional orders
-            α = 0.7 to 0.99 and investigated the influence
-            of α on numerical solutions.
-        </li>
-
-        <li>
-            Developed classical (heat, transport and wave)
-            and fractional versions of the corresponding
-            problems as benchmarks. Verified stability
-            conditions r ≤ 1/2 and r ≤ 1 for classical
-            explicit schemes.
-        </li>
-
-        <li>
-            Performed consistency analysis, with temporal
-            order O(Δτ<sup>2−α</sup>), and evaluated
-            numerical accuracy using maximum absolute
-            and root mean square (RMS) errors against
-            exact solutions.
-        </li>
-
-        <li>
-            Identified rigorous stability analysis of
-            fully discrete memory-term schemes as an
-            open question for future research.
-        </li>
-
-        <li>
-            Implemented all numerical experiments using MATLAB.
-        </li>
-    </ul>
-    <a href="https://github.com/muhammednasid/MATLAB-Numerical-Methods---FDM-repository"
-   target="_blank"
-   rel="noopener noreferrer">
-   View GitHub Repository →
-</a>
-
-
-    </div>
-</section>
-
-<section id="news">
-    <h2>Latest News & Updates</h2>
-
-    <div class="news-item">
-        <span class="news-date">December 2026</span>
-        <p>
-            Completed my M.Sc. in Applied Mathematics
-            at the Central University of Tamil Nadu.
-        </p>
-    </div>
-
-    <div class="news-item">
-        <span class="news-date">December 2026</span>
-        <p>
-            Launched my academic portfolio website.
-        </p>
-    </div>
-
-    <div class="news-item">
-        <span class="news-date">2026</span>
-        <p>
-            Completed my master's dissertation on numerical
-            methods for tempered fractional partial
-            differential equations.
-        </p>
-    </div>
-</section>
-
-
-<section id="skills" style="background:#edf1f6;" >
-    <div class="content">
-        <h2 class="section-title">Technical Skills</h2>
-
-        <div class="skills">
-            <span class="skill">MATLAB</span>
-            <span class="skill">Python</span>
-            <span class="skill">LaTeX</span>
-            <span class="skill">Numerical Analysis</span>
-            <span class="skill">Finite Difference Methods</span>
-            <span class="skill">Partial Differential Equations</span>
-            <span class="skill">Scientific Computing</span>
-            <span class="skill">SQL</span>
+        <h2 class="section-title">Latest News &amp; Updates</h2>
+        <div class="news-item">
+            <span class="news-date">December 2026</span>
+            <p>Completed my M.Sc. in Applied Mathematics at the Central University of Tamil Nadu.</p>
+        </div>
+        <div class="news-item">
+            <span class="news-date">December 2026</span>
+            <p>Launched my academic portfolio website.</p>
+        </div>
+        <div class="news-item">
+            <span class="news-date">2026</span>
+            <p>Completed my master's dissertation on numerical methods for tempered fractional partial differential equations.</p>
         </div>
     </div>
 </section>
-
-
-
+</main>
 
 <footer>
-    
-
     <div class="social-links">
-
-        <!-- GitHub -->
-        <a href="https://github.com/muhammednasid"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="GitHub">
-            <i class="fab fa-github"></i>
-        </a>
-
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/muhammed-nasid-k-t/"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="LinkedIn">
-            <i class="fab fa-linkedin"></i>
-        </a>
-
-        <!-- Instagram -->
-        <a href="https://www.instagram.com/muha_nas__/"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="Instagram">
-            <i class="fab fa-instagram"></i>
-        </a>
-
-        <!-- X -->
-        <a href="https://x.com/muha_nas__"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="X">
-            <i class="fab fa-x-twitter"></i>
-        </a>
-
+        <a href="https://github.com/muhammednasid" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/muhammed-nasid-k-t/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/muha_nas__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/muha_nas__" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
     </div>
-    <p>© 2026 Muhammed Nasid K T | Academic Portfolio</p>
+    <p>© 2027 Muhammed Nasid K T | Academic Portfolio</p>
 </footer>
-
-
 </body>
 </html>
