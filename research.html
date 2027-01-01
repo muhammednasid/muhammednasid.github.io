@@ -49,12 +49,26 @@
     <p>Academic Portfolio | Hosted by GitHub Pages.</p>
     <p>Last updated: <span id="last-updated"></span></p>
 </footer>
-    <script>
-    document.getElementById("copyright-year").textContent =
-        new Date().getFullYear();
+    
+<script>
+    // Fixed copyright year
+    document.getElementById("copyright-year").textContent = "2026";
 
-    document.getElementById("last-updated").textContent =
-        "January 1, 2027";
+    // Automatically load last updated date
+    fetch('last-updated.txt', { cache: 'no-store' })
+        .then(response => {
+            if (!response.ok) throw new Error("Date unavailable");
+            return response.text();
+        })
+        .then(date => {
+            document.getElementById("last-updated").textContent = date.trim();
+        })
+        .catch(() => {
+            document.getElementById("last-updated").textContent = "Date unavailable";
+        });
 </script>
+</body>
+</html>
+
 </body>
 </html>
