@@ -37,10 +37,7 @@ function displayNews(containerId, limit) {
 
             ${isHomePage ? `
                 <p class="news-preview">${item.text}</p>
-                <details class="news-read-more">
-                    <summary>Read more</summary>
-                    <p>${item.text}</p>
-                </details>
+                <a href="news.html" class="news-read-more">Read more</a>
             ` : `
                 <p>${item.text}</p>
             `}
