@@ -30,21 +30,31 @@ function displayNews(containerId, limit) {
     const isHomePage = typeof limit === "number";
     const items = isHomePage ? newsItems.slice(0, limit) : newsItems;
 
-    container.innerHTML = items.map((item, index) => `
+    container.innerHTML = items.map(item => `
         <div class="news-item">
             <span class="news-date">${item.date}</span>
             <h3>${item.title}</h3>
 
-           ${isHomePage ? `
-    <p class="news-preview">${item.text}</p>
-    <a href="news.html" class="news-read-more">Read more</a>
-` : `
-    <p>${item.text}</p>
-`}
+            ${isHomePage ? `
+                <p class="news-preview">${item.text}</p>
+                <a href="news.html" class="news-read-more">Read more</a>
+            ` : `
+                <p>${item.text}</p>
+            `}
         </div>
     `).join("");
+
+    if (isHomePage) {
+        container.querySelectorAll(".news-item").forEach(newsItem => {
+            const preview = newsItem.querySelector(".news-preview");
+            const readMore = newsItem.querySelector(".news-read-more");
+
+            if (preview.scrollHeight > preview.clientHeight + 1) {
+                readMore.style.display = "inline-block";
+            }
+        });
+    }
 }
 
 displayNews("latest-news-list", 3);
 displayNews("all-news-list");
-
