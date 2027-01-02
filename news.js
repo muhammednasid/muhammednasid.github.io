@@ -22,20 +22,32 @@ const newsItems = [
     }
 ];
 
+
 function displayNews(containerId, limit) {
     const container = document.getElementById(containerId);
     if (!container) return;
 
-    const items = limit ? newsItems.slice(0, limit) : newsItems;
+    const isHomePage = typeof limit === "number";
+    const items = isHomePage ? newsItems.slice(0, limit) : newsItems;
 
-    container.innerHTML = items.map(item => `
+    container.innerHTML = items.map((item, index) => `
         <div class="news-item">
             <span class="news-date">${item.date}</span>
             <h3>${item.title}</h3>
-            <p>${item.text}</p>
+
+            ${isHomePage ? `
+                <p class="news-preview">${item.text}</p>
+                <details class="news-read-more">
+                    <summary>Read more</summary>
+                    <p>${item.text}</p>
+                </details>
+            ` : `
+                <p>${item.text}</p>
+            `}
         </div>
     `).join("");
 }
 
 displayNews("latest-news-list", 3);
 displayNews("all-news-list");
+
