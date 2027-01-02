@@ -35,12 +35,12 @@ function displayNews(containerId, limit) {
             <span class="news-date">${item.date}</span>
             <h3>${item.title}</h3>
 
-            ${isHomePage ? `
-                <p class="news-preview">${item.text}</p>
-                <a href="news.html" class="news-read-more">Read more</a>
-            ` : `
-                <p>${item.text}</p>
-            `}
+           ${isHomePage ? `
+    <p class="news-preview">${item.text}</p>
+    <a href="news.html" class="news-read-more">Read more</a>
+` : `
+    <p>${item.text}</p>
+`}
         </div>
     `).join("");
 }
