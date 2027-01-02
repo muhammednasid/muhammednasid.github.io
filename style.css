@@ -127,3 +127,10 @@ footer {
 .news-read-more summary:hover {
     text-decoration: underline;
 }
+
+.news-read-more {
+    display: none;
+    color: #65d6ad;
+    cursor: pointer;
+    font-weight: 600;
+}
