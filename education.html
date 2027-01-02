@@ -49,7 +49,7 @@
    
 <script>
     // Fixed copyright year
-    document.getElementById("copyright-year").textContent = "2026";
+   document.getElementById("copyright-year").textContent = new Date().getFullYear();
 
     // Automatically load last updated date
     fetch('last-updated.txt', { cache: 'no-store' })
