@@ -116,12 +116,13 @@ footer {
 .news-read-more {
     display: none;
     margin-top: 5px;
-    color: #65d6ad;
+    color: #4A90E2;
     cursor: pointer;
     font-weight: 600;
     text-decoration: none;
 }
 
 .news-read-more:hover {
+     color: #2563A6;
     text-decoration: underline;
 }
