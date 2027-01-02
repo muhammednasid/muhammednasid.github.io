@@ -127,6 +127,13 @@ footer {
 .news-read-more summary:hover {
     text-decoration: underline;
 }
+.news-preview {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
 
 .news-read-more {
     display: none;
