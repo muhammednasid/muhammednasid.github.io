@@ -114,30 +114,14 @@ footer {
 }
 
 .news-read-more {
-    margin-top: 5px;
-}
-
-.news-read-more summary {
-    color: #65d6ad;
-    cursor: pointer;
-    font-weight: 600;
-    display: inline-block;
-}
-
-.news-read-more summary:hover {
-    text-decoration: underline;
-}
-.news-preview {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 1;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-.news-read-more {
     display: none;
+    margin-top: 5px;
     color: #65d6ad;
     cursor: pointer;
     font-weight: 600;
+    text-decoration: none;
+}
+
+.news-read-more:hover {
+    text-decoration: underline;
 }
