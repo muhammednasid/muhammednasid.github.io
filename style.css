@@ -143,9 +143,9 @@ footer {
     }
 
     .menu-toggle {
-        display: block;
-        margin: 10px auto;
-    }
+    display: block;
+    margin: 10px 15px 10px auto;
+}
 
     nav {
         display: none;
